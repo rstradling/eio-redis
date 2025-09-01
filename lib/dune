@@ -1,4 +1,4 @@
 (library
- (public_name redis-ocaml)
- (name redis_ocaml)
+ (public_name eio-redis)
+ (name eio_redis)
  (libraries eio))

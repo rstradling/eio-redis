@@ -1,7 +1,7 @@
 open OUnit2
 open Redis_ocaml 
 open Eio.Std
-  open Client.ResponseReader
+open Client.ResponseReader
 
 let test_connect_client _ = 
   Eio_main.run @@ fun env ->
