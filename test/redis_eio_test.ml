@@ -1,5 +1,5 @@
 open OUnit2
-open Redis_ocaml 
+open Redis_eio
 open Eio.Std
 open Client.ResponseReader
 
